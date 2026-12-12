@@ -1,7 +1,7 @@
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/CoteNite/CoteNite/main/intro-animation.svg"
+    src="https://raw.githubusercontent.com/CoteNite/Blog_img/master/blogImg/nice.gif"
     width="100%"
-    alt="Introduction Animation"
+    alt="Test GIF"
   />
 </div>
