@@ -16,6 +16,8 @@
     <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=CoteNite&count_private=true&title_color=006AFF&icon_color=0579C3&text_color=417E87&bg_color=00000000&layout=compact&hide=scss&exclude_repo=-,Draw-Numbers,Garbage-Classification-Search" alt="GitHub-Language-Stats" width="500"/>
   </a>
 </center>
-
+<img src="https://raw.githubusercontent.com/CoteNite/Blog_img/master/blogImg/nice.gif" width="100%">
 
 </div>
+
+
