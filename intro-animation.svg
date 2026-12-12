@@ -1,72 +1,122 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xhtml="http://www.w3.org/1999/xhtml"
      width="900"
      height="500"
      viewBox="0 0 900 500">
 
   <defs>
-    <filter id="blur">
+    <!-- Gaussian blur -->
+    <filter id="blur"
+            x="-20%" y="-20%"
+            width="140%" height="140%">
       <feGaussianBlur stdDeviation="0">
-        <animate attributeName="stdDeviation"
-                 from="0" to="12"
-                 begin="1.5s" dur="1.5s"
-                 fill="freeze"/>
+        <animate
+          attributeName="stdDeviation"
+          from="0"
+          to="12"
+          begin="1.5s"
+          dur="1.5s"
+          fill="freeze"/>
       </feGaussianBlur>
     </filter>
+
+    <!-- Dark background -->
+    <linearGradient id="background"
+                    x1="0" y1="0"
+                    x2="1" y2="1">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#24212d"/>
+    </linearGradient>
   </defs>
 
-  <!-- Introduction text -->
-  <g filter="url(#blur)">
-    <g opacity="1">
-      <animate attributeName="opacity"
-               from="1" to="0"
-               begin="1.5s" dur="1.5s"
-               fill="freeze"/>
+  <!-- Background -->
+  <rect x="0" y="0"
+        width="900"
+        height="500"
+        fill="url(#background)"/>
 
-      <text x="450" y="100"
-            text-anchor="middle"
-            font-size="32"
-            font-family="Arial, sans-serif"
-            fill="#8F7FD3">
-        Hello! Welcome to My Site!
+  <!-- Introduction -->
+  <g filter="url(#blur)">
+    <animate
+      attributeName="opacity"
+      from="1"
+      to="0"
+      begin="1.5s"
+      dur="1.5s"
+      fill="freeze"/>
+
+    <!-- Text panel -->
+    <rect x="70" y="45"
+          width="760"
+          height="410"
+          rx="20"
+          fill="#25232e"
+          stroke="#8F7FD3"
+          stroke-opacity="0.3"
+          stroke-width="1"/>
+
+    <!-- Title -->
+    <text x="450" y="130"
+          text-anchor="middle"
+          font-size="34"
+          font-family="Arial, sans-serif"
+          font-weight="bold"
+          fill="#8F7FD3">
+      Hello! Welcome to My Site!
+    </text>
+
+    <!-- Introduction text -->
+    <g font-size="19"
+       font-family="Arial, sans-serif"
+       fill="#FFFFFF"
+       text-anchor="middle">
+
+      <text x="450" y="220">
+        Mainly using Java/Kotlin (SpringBoot)
       </text>
 
-      <g font-size="18"
-         font-family="Arial, sans-serif"
-         fill="currentColor"
-         text-anchor="middle">
+      <text x="450" y="270">
+        Back-end or full-stack engineer (by Vibe :D)
+      </text>
 
-        <text x="450" y="190">
-          Mainly using Java/Kotlin (SpringBoot)
-        </text>
+      <text x="450" y="320">
+        On the road to Agent engineer
+      </text>
 
-        <text x="450" y="230">
-          Back-end or full-stack engineer (by Vibe :D)
-        </text>
-
-        <text x="450" y="270">
-          On the road to Agent engineer
-        </text>
-
-        <text x="450" y="320">
+      <a href="https://cotenite.github.io/blog/"
+         target="_blank">
+        <text x="450" y="390"
+              font-size="17"
+              fill="#B8A8F0"
+              text-decoration="underline">
           You can learn more about me through my blog
         </text>
-      </g>
+      </a>
     </g>
   </g>
 
-  <!-- Image fade in -->
+  <!-- GIF image -->
   <g opacity="0">
-    <animate attributeName="opacity"
-             from="0" to="1"
-             begin="3s" dur="2s"
-             fill="freeze"/>
+    <animate
+      attributeName="opacity"
+      from="0"
+      to="1"
+      begin="3s"
+      dur="2s"
+      fill="freeze"/>
 
-    <image
-      href="https://raw.githubusercontent.com/CoteNite/Blog_img/master/blogImg/nice.gif"
-      x="0" y="0"
-      width="900" height="500"
-      preserveAspectRatio="xMidYMid slice"/>
+    <foreignObject x="0" y="0"
+                   width="900"
+                   height="500">
+      <xhtml:div xmlns="http://www.w3.org/1999/xhtml"
+                 style="width:900px;height:500px;overflow:hidden;">
+        <xhtml:img
+          src="https://raw.githubusercontent.com/CoteNite/Blog_img/master/blogImg/nice.gif"
+          alt="Introduction animation"
+          style="width:900px;height:500px;object-fit:cover;display:block;"/>
+      </xhtml:div>
+    </foreignObject>
   </g>
 
 </svg>
