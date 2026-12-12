@@ -1,0 +1,72 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900"
+     height="500"
+     viewBox="0 0 900 500">
+
+  <defs>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="0">
+        <animate attributeName="stdDeviation"
+                 from="0" to="12"
+                 begin="1.5s" dur="1.5s"
+                 fill="freeze"/>
+      </feGaussianBlur>
+    </filter>
+  </defs>
+
+  <!-- Introduction text -->
+  <g filter="url(#blur)">
+    <g opacity="1">
+      <animate attributeName="opacity"
+               from="1" to="0"
+               begin="1.5s" dur="1.5s"
+               fill="freeze"/>
+
+      <text x="450" y="100"
+            text-anchor="middle"
+            font-size="32"
+            font-family="Arial, sans-serif"
+            fill="#8F7FD3">
+        Hello! Welcome to My Site!
+      </text>
+
+      <g font-size="18"
+         font-family="Arial, sans-serif"
+         fill="currentColor"
+         text-anchor="middle">
+
+        <text x="450" y="190">
+          Mainly using Java/Kotlin (SpringBoot)
+        </text>
+
+        <text x="450" y="230">
+          Back-end or full-stack engineer (by Vibe :D)
+        </text>
+
+        <text x="450" y="270">
+          On the road to Agent engineer
+        </text>
+
+        <text x="450" y="320">
+          You can learn more about me through my blog
+        </text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Image fade in -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+             from="0" to="1"
+             begin="3s" dur="2s"
+             fill="freeze"/>
+
+    <image
+      href="https://raw.githubusercontent.com/CoteNite/Blog_img/master/blogImg/nice.gif"
+      x="0" y="0"
+      width="900" height="500"
+      preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+</svg>
